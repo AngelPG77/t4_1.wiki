@@ -189,7 +189,7 @@ Toca "Productos"
     ↓
 Catálogo abierto
     ↓
-Toca ➕ para:
+Toca + para:
   - Doble Cheese Burger (añade 2)
   - Patatas Fritas (añade 1)
   - Coca Cola (añade 3)
